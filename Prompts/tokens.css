@@ -1,0 +1,9 @@
+/* LeakShield tokens (Tailwind)
+   prism:    DEFAULT #FAF9FF (page)   card #FFFFFF
+   lavender: DEFAULT #7C5DFA (action) soft #EDE9FE (tint)   ink #4C1D95 (text)
+   theme.extend.colors = {
+     prism:    { DEFAULT: "#FAF9FF", card: "#FFFFFF" },
+     lavender: { DEFAULT: "#7C5DFA", soft: "#EDE9FE", ink: "#4C1D95" },
+   }
+   usage: bg-prism text-lavender-ink | bg-prism-card border-lavender-soft
+*/
